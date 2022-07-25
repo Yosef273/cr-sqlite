@@ -1,5 +1,5 @@
 {
-  "name": "@aphro/crsqlite-migrator",
+  "name": "@aphro/cfsqlite-migrator",
   "version": "0.0.1",
   "main": "bin/cli.js",
   "description": "",
