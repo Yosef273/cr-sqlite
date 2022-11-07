@@ -1,0 +1,26 @@
+{
+  "name": "@vlcn.io/xplat-api",
+  "type": "module",
+  "version": "0.0.2",
+  "files": [
+    "dist"
+  ],
+  "module": "dist/xplat-api.js",
+  "main": "dist/xplat-api.js",
+  "sideEffects": false,
+  "devDependencies": {
+    "typescript": "^4.8.4"
+  },
+  "scripts": {
+    "build": "tsc --build",
+    "watch": "tsc --build --watch"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:vlcn-io/cr-sqlite.git",
+    "directory": "https://github.com/vlcn-io/cr-sqlite/tree/main/pkg/xplat-api"
+  },
+  "dependencies": {
+    "comlink": "^4.3.1"
+  }
+}
