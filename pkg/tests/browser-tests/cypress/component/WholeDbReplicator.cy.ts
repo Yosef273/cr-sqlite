@@ -1,4 +1,4 @@
-import { wdbTests } from "@vlcn.io/replicator-xplat-tests";
+import { wdbTests } from "@vlcn.io/xplat-tests";
 import sqliteWasm from "@vlcn.io/crsqlite-wasm";
 
 const crsqlite = await sqliteWasm();
