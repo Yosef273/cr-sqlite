@@ -3,7 +3,7 @@ import * as Comlink from "comlink";
 import DBWorker from "@vlcn.io/crsqlite-wasm/dist/comlinked?worker";
 import { API } from "@vlcn.io/crsqlite-wasm/dist/comlinked";
 
-const db = Comlink.wrap(new DBWorker()) as API;
+const db = Comlink.wrap<API>(new DBWorker());
 
 async function onReady() {
   console.log("ready");
