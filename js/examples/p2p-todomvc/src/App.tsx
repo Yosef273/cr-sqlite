@@ -34,7 +34,7 @@ function Header({ ctx }: { ctx: Ctx }) {
             ctx.db.exec("INSERT INTO todo VALUES (?, ?, ?)", [
               nanoid(),
               target.value,
-              false,
+              0,
             ]);
             setNewText("");
           }
@@ -66,7 +66,7 @@ const TodoView = ({
   };
   const toggleTodo = () => {
     ctx.db.exec(`UPDATE todo SET completed = ? WHERE id = ?`, [
-      !todo.completed,
+      todo.completed ? 0 : 1,
       todo.id,
     ]);
   };
