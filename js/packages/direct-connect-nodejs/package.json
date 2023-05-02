@@ -1,5 +1,5 @@
 {
-  "name": "@vlcn.io/direct-connect-server",
+  "name": "@vlcn.io/direct-connect-nodejs",
   "type": "module",
   "version": "0.9.0",
   "files": [
@@ -26,7 +26,7 @@
   "repository": {
     "type": "git",
     "url": "git@github.com:vlcn-io/cr-sqlite.git",
-    "directory": "https://github.com/vlcn-io/cr-sqlite/tree/main/js/packages/server-http"
+    "directory": "https://github.com/vlcn-io/cr-sqlite/tree/main/js/packages/direct-connect-nodejs"
   },
   "dependencies": {
     "@vlcn.io/crsqlite": "workspace:*",
