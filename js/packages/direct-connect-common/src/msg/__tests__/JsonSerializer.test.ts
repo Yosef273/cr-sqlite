@@ -133,27 +133,13 @@ test("StreamingChangesMsg", () => {
 });
 
 test("ApplyChangesResponse", () => {
-  fc.assert(
-    fc.property(
-      fc.tuple(fc.bigIntN(64), fc.integer({ min: 0 })),
-      fc.oneof(
-        fc.constant("ok"),
-        fc.constant("schemaMismatch"),
-        fc.constant("outOfOrder")
-      ),
-      (seqEnd, status) => {
-        const serializer = new JsonSerializer();
-        const msg = {
-          _tag: tags.applyChangesResponse,
-          seqEnd,
-          status,
-        } as const;
-        const encoded = serializer.encode(msg as any);
-        const decoded = serializer.decode(encoded);
-        expect(decoded).toEqual(msg);
-      }
-    )
-  );
+  const serializer = new JsonSerializer();
+  const msg = {
+    _tag: tags.applyChangesResponse,
+  } as const;
+  const encoded = serializer.encode(msg as any);
+  const decoded = serializer.decode(encoded);
+  expect(decoded).toEqual(msg);
 });
 
 test("CreateOrMigrateResponse", () => {
